@@ -77,6 +77,14 @@ class Garv:
   </tr>
 </table>
 
+<p align="center">
+  <a href="https://github.com/Garv3068/AlgoLens">
+    <img src="https://raw.githubusercontent.com/Garv3068/AlgoLens/main/assets/AlgoLens-LeetcodeExtension-gif.gif" width="80%" alt="AlgoLens in action" />
+  </a>
+  <br/>
+  <sub>AlgoLens in action: watch your LeetCode solution execute step by step</sub>
+</p>
+
 ---
 
 ### ⚡ Tech Arsenal
