@@ -43,16 +43,18 @@ class Garv:
 <table>
   <tr>
     <td width="50%" valign="top">
-  <h4>🔍 <a href="https://github.com/Garv3068/AlgoLens">AlgoLens</a></h4>
-  <p>Chrome side-panel extension that puts an X-ray on your LeetCode solutions. Write Python or Java as usual, hit <b>Visualize</b>, and watch your actual code execute step by step.</p>
-  <img src="https://raw.githubusercontent.com/Garv3068/AlgoLens/main/assets/AlgoLens-LeetcodeExtension-gif.gif" width="100%" alt="AlgoLens demo" />
-  <br/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Chrome_Extension-4285F4?style=flat-square&logo=googlechrome&logoColor=white" />
-</td>
+      <h4>🔍 <a href="https://github.com/Garv3068/AlgoLens">AlgoLens</a></h4>
+      <p>Chrome side-panel extension that puts an X-ray on your LeetCode solutions. Write Python or Java as usual, hit <b>Visualize</b>, and watch your actual code execute step by step.</p>
+      <img src="https://raw.githubusercontent.com/Garv3068/AlgoLens/main/assets/AlgoLens-LeetcodeExtension-gif.gif" width="100%" alt="AlgoLens demo" />
+      <br/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+      <img src="https://img.shields.io/badge/Chrome_Extension-4285F4?style=flat-square&logo=googlechrome&logoColor=white" />
+    </td>
     <td width="50%" valign="top">
       <h4>🛡️ <a href="https://github.com/Garv3068/SENTINEL">SENTINEL</a></h4>
       <p>Shows what a file would make your AI coding agent do. Static analyzer, merge gate and signed lockfile for <code>CLAUDE.md</code>, <code>AGENTS.md</code>, <code>.cursorrules</code>, hooks and MCP configs.</p>
+      <img src="https://raw.githubusercontent.com/Garv3068/SENTINEL/main/docs/img/banner-dark.svg" width="100%" alt="SENTINEL banner" />
+      <br/>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
       <img src="https://img.shields.io/badge/Security-FF4B4B?style=flat-square&logo=hackthebox&logoColor=white" />
     </td>
