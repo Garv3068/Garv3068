@@ -1,18 +1,18 @@
-&#x20;<!-- Header -->
+ <!-- Header -->
 
 <p align="center">
-&#x20; <img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=210&section=header&text=Garv%20Goel&fontSize=60&fontColor=00f5d4&fontAlignY=38&desc=building%20useful%20AI%20%26%20developer%20tools&descAlignY=58&descSize=18&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0f0c29,50:302b63,100:24243e\&height=210\&section=header\&text=Garv%20Goel\&fontSize=60\&fontColor=00f5d4\&fontAlignY=38\&desc=building%20useful%20AI%20%26%20developer%20tools\&descAlignY=58\&descSize=18\&animation=fadeIn)" alt="Garv Goel profile banner" />
+  <img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=210&section=header&text=Garv%20Goel&fontSize=60&fontColor=00f5d4&fontAlignY=38&desc=building%20useful%20AI%20%26%20developer%20tools&descAlignY=58&descSize=18&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0f0c29,50:302b63,100:24243e\&height=210\&section=header\&text=Garv%20Goel\&fontSize=60\&fontColor=00f5d4\&fontAlignY=38\&desc=building%20useful%20AI%20%26%20developer%20tools\&descAlignY=58\&descSize=18\&animation=fadeIn)" alt="Garv Goel profile banner" />
 </p>
 
 <p align="center">
-&#x20; <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00F5D4&center=true&vCenter=true&width=650&lines=%24+whoami+%E2%86%92+Garv+Goel;%24+CS+student+%7C+developer+%7C+builder;%24+building+AI-powered+tools;%24+making+complex+systems+easier+to+understand;%24+always+learning+%26+shipping](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&duration=3000\&pause=1000\&color=00F5D4\&center=true\&vCenter=true\&width=650\&lines=%24+whoami+%E2%86%92+Garv+Goel;%24+CS+student+%7C+developer+%7C+builder;%24+building+AI-powered+tools;%24+making+complex+systems+easier+to+understand;%24+always+learning+%26+shipping)" alt="Typing introduction" />
+  <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00F5D4&center=true&vCenter=true&width=650&lines=%24+whoami+%E2%86%92+Garv+Goel;%24+CS+student+%7C+developer+%7C+builder;%24+building+AI-powered+tools;%24+making+complex+systems+easier+to+understand;%24+always+learning+%26+shipping](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&duration=3000\&pause=1000\&color=00F5D4\&center=true\&vCenter=true\&width=650\&lines=%24+whoami+%E2%86%92+Garv+Goel;%24+CS+student+%7C+developer+%7C+builder;%24+building+AI-powered+tools;%24+making+complex+systems+easier+to+understand;%24+always+learning+%26+shipping)" alt="Typing introduction" />
 </p>
 
 <p align="center">
-&#x20; <a href="[https://www.linkedin.com/in/garv-goel-32689438b/](https://www.linkedin.com/in/garv-goel-32689438b/)"><img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" /></a>
-&#x20; <a href="[https://leetcode.com/u/Garv_3068/](https://leetcode.com/u/Garv_3068/)"><img src="[https://img.shields.io/badge/LeetCode-1A1A1A?style=for-the-badge&logo=leetcode&logoColor=FFA116](https://img.shields.io/badge/LeetCode-1A1A1A?style=for-the-badge\&logo=leetcode\&logoColor=FFA116)" alt="LeetCode" /></a>
-&#x20; <a href="[https://me.developers.google.com/u/garv3068](https://me.developers.google.com/u/garv3068)"><img src="[https://img.shields.io/badge/Google_Developer-4285F4?style=for-the-badge&logo=google&logoColor=white](https://img.shields.io/badge/Google_Developer-4285F4?style=for-the-badge\&logo=google\&logoColor=white)" alt="Google Developer" /></a>
-&#x20; <img src="[https://komarev.com/ghpvc/?username=Garv3068&style=for-the-badge&color=00f5d4&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=Garv3068\&style=for-the-badge\&color=00f5d4\&label=PROFILE+VIEWS)" alt="Profile views" />
+  <a href="[https://www.linkedin.com/in/garv-goel-32689438b/](https://www.linkedin.com/in/garv-goel-32689438b/)"><img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" /></a>
+  <a href="[https://leetcode.com/u/Garv_3068/](https://leetcode.com/u/Garv_3068/)"><img src="[https://img.shields.io/badge/LeetCode-1A1A1A?style=for-the-badge&logo=leetcode&logoColor=FFA116](https://img.shields.io/badge/LeetCode-1A1A1A?style=for-the-badge\&logo=leetcode\&logoColor=FFA116)" alt="LeetCode" /></a>
+  <a href="[https://me.developers.google.com/u/garv3068](https://me.developers.google.com/u/garv3068)"><img src="[https://img.shields.io/badge/Google_Developer-4285F4?style=for-the-badge&logo=google&logoColor=white](https://img.shields.io/badge/Google_Developer-4285F4?style=for-the-badge\&logo=google\&logoColor=white)" alt="Google Developer" /></a>
+  <img src="[https://komarev.com/ghpvc/?username=Garv3068&style=for-the-badge&color=00f5d4&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=Garv3068\&style=for-the-badge\&color=00f5d4\&label=PROFILE+VIEWS)" alt="Profile views" />
 </p>
 
 ---
@@ -61,7 +61,7 @@ class Garv:
 ### ⚡ Tech Stack
 
 <p align="center">
-&#x20; <img src="[https://skillicons.dev/icons?i=python,java,js,html,css,react,mysql,git,github,vscode,linux,jupyter&theme=dark](https://skillicons.dev/icons?i=python,java,js,html,css,react,mysql,git,github,vscode,linux,jupyter\&theme=dark)" alt="Technologies and tools" />
+  <img src="[https://skillicons.dev/icons?i=python,java,js,html,css,react,mysql,git,github,vscode,linux,jupyter&theme=dark](https://skillicons.dev/icons?i=python,java,js,html,css,react,mysql,git,github,vscode,linux,jupyter\&theme=dark)" alt="Technologies and tools" />
 </p>
 
 ---
