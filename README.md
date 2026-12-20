@@ -79,9 +79,7 @@ class Garv:
 
 \<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Garv3068&theme=tokyonight&hide_border=true&background=0f0c29&ring=00f5d4&fire=00f5d4&currStreakLabel=00f5d4](https://streak-stats.demolab.com?user=Garv3068\&theme=tokyonight\&hide_border=true\&background=0f0c29\&ring=00f5d4\&fire=00f5d4\&currStreakLabel=00f5d4)" alt="GitHub contribution streak" /> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Garv3068&bg_color=0f0c29&color=00f5d4&line=00f5d4&point=ffffff&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Garv3068\&bg_color=0f0c29\&color=00f5d4\&line=00f5d4\&point=ffffff\&area=true\&hide_border=true)" alt="GitHub activity graph" />
-\</p>
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Garv3068&bg_color=0f0c29&color=00f5d4&line=00f5d4&point=ffffff&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Garv3068\&bg_color=0f0c29\&color=00f5d4\&line=00f5d4\&point=ffffff\&area=true\&hide_border=true)" alt="GitHub activity graph" /> \</p>
 
 ---
 
